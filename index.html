@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>if(location.protocol==='http:'&&/(^|\.)lerenjagen\.nl$/.test(location.hostname))location.replace('https://lerenjagen.nl'+location.pathname+location.search)</script>
 <title>Leren Jagen</title>
 <meta name="description" content="Oefen voor je jachtexamen, 3 minuten per keer. Met echte foto's en ezelsbruggen.">
 <meta property="og:title" content="Leren Jagen"><meta property="og:description" content="Wou je net gaan scrollen? Pak eerst een les voor je jachtexamen. Drie minuten."><meta property="og:image" content="https://lerenjagen.nl/icoon-512.png"><meta property="og:locale" content="nl_NL"><meta name="theme-color" content="#0F3F37">
@@ -191,7 +192,7 @@ const fant=ja=>{const c=fq[fi],k={...fst()};if(!c.h||!ja)k[c.s.id]=ja?1:0;zet({f
  if(++fi<fq.length)return fkaart();const d={...me().dag};d[dk()]=(d[dk()]||0)+1;zet({dag:d});const m=Object.values(fm);$('fs').hidden=true;$('fe').hidden=false;$('fsc').textContent=`${ft-m.length} van ${ft} meteen goed`;$('fkz').textContent=m.length?'Deze komen de volgende keer als eerste terug:':'Alles wist je. Naar buiten dus.';
  $('fl').replaceChildren(...m.map(s=>{const l=document.createElement('li'),b=document.createElement('strong');b.textContent=s.n+'. ';l.append(b,s.b);return l}));scrollTo(0,0)};
 document.querySelector('.sla').onclick=()=>mix();$('flash').onclick=$('flash2').onclick=$('fander').onclick=()=>D&&stapels();$('fk').onclick=$('fom').onclick=fdraai;$('fja').onclick=()=>fant(true);$('fnee').onclick=()=>fant(false);$('fweer').onclick=fstart;$('terug5').onclick=$('fstop').onclick=$('fhuis').onclick=()=>show('home');
-fetch('data.json?v=2').then(r=>r.json()).then(d=>{for(const m of d.mods)for(const s of m.s)s.vr=[1,3].includes(m.id)?'Welke vogel is dit?':m.id===7?'Welke plant of boom is dit?':'Welk dier is dit?';// hoofdstukken (d.h) volgen de cursus, d.mods blijft de vaste volgorde voor de spaarcode
+fetch('data.json?v=3').then(r=>r.json()).then(d=>{for(const m of d.mods)for(const s of m.s)s.vr=[1,3].includes(m.id)?'Welke vogel is dit?':m.id===7?'Welke plant of boom is dit?':'Welk dier is dit?';// hoofdstukken (d.h) volgen de cursus, d.mods blijft de vaste volgorde voor de spaarcode
  for(const h of d.h){const m=d.mods.find(x=>x.id===h.m);h.c=m.n;h.s=h.v?[]:m.s;h.l=h.v?m.v.filter(x=>h.v.includes(x.id)):items(m)}
  {const o=me().had||[],nw=[...new Set(o.flatMap(n=>d.h.some(h=>h.n===n)?[n]:d.h.filter(h=>h.c===n).map(h=>h.n)))];if(nw.join()!==o.join())M._.had=nw}
  D=d;if($('quiz').hidden&&$('klaar').hidden)show('home');
