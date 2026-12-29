@@ -147,7 +147,7 @@ const pak=(l,m)=>sh(l).sort((a,b)=>{const w=x=>{const s=st(x.id);return s.f?0:!s
 // anonieme teller, alleen op de eigen site geladen
 const tel=(p,t)=>{try{window.goatcounter?.count?.({path:p,title:t,event:true})}catch{}};
 // na drie bezoeken een bedankje. BETAAL leeg: alleen Instagram. Invullen als [[tekst, bedrag, link], ...]
-const BETAAL=[];
+const BETAAL=[['5 kleiduiven','2,50 euro','https://paypal.me/HaroldMeerveld/2.50EUR'],['10','5 euro','https://paypal.me/HaroldMeerveld/5EUR'],['een heel rondje','10 euro','https://paypal.me/HaroldMeerveld/10EUR']];
 const bezoek=()=>{const b=me().bz||{n:0,t:0};if(Date.now()-b.t>18e5)zet({bz:{n:b.n+1,t:Date.now()}})};
 const dank=()=>{const v=BETAAL.length?2:1,n=me().bz?.n||0,z=me().dv;
  // een keer laten zien: alleen tijdens het bezoek waarin het voor het eerst verscheen
