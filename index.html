@@ -235,6 +235,10 @@ const kies=(b,o,a)=>{const x=cur.x,ok=o===a,s=st(x.id);for(const k of $('opt').c
 // Insta regeltje onder de uitslag: na les 2 en minstens drie lessen later nog een keer, nooit meer na een tik op Instagram
 const insta=tl=>{const g=me().ig||{n:0,l:0},toon=!g.t&&g.n<2&&tl>=(g.n?g.l+3:2);$('igu').hidden=!toon;if(toon)zet({ig:{n:g.n+1,l:tl}})};
 // beginscherm: op een iPhone heeft het icoon een eigen geheugen, los van Safari. Daarom de code mee
+// Versie: bij elke wijziging hier en in versie.txt hetzelfde nieuwe nummer. Het icoon op een iPhone blijft anders dagen op de oude versie hangen
+const VERSIE='20261231-4';
+const verver=async()=>{if($('home').hidden||$('pop').open)return;try{const r=await fetch('versie.txt?t='+Date.now(),{cache:'no-store'}),n=r.ok?(await r.text()).trim():'';if(!/^\d{8}-\d+$/.test(n)||n===VERSIE||sessionStorage.getItem('lj-v')===n)return;sessionStorage.setItem('lj-v',n);await fetch(location.pathname,{cache:'reload'});if(!$('home').hidden)location.reload()}catch{}};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)verver()});setTimeout(verver,1500);
 const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),AND=/Android/.test(navigator.userAgent),SA=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
 let inst=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();inst=e});
 const lessen=()=>Object.values(me().dag).reduce((a,b)=>a+b,0);
