@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><title>Stampwerk, Leren Jagen</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Twaalf jachtvogels uit je hoofd leren, met foto's en ezelsbruggen."><meta name="theme-color" content="#0F3F37"><link rel="icon" href="../icoon-192.png"><link rel="apple-touch-icon" href="../icoon-180.png"><link rel="manifest" href="../manifest.webmanifest">
+<style>@font-face{font-family:Gabarito;font-weight:700;font-display:swap;src:url(../f/gabarito-700.woff2)}@font-face{font-family:Gabarito;font-weight:800;font-display:swap;src:url(../f/gabarito-800.woff2)}@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(../f/figtree-400.woff2)}@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(../f/figtree-600.woff2)}</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F3F1E7,#0b221e);--ink:light-dark(#11231f,#f1f5ee);--mid:light-dark(#56665f,#a9bbb2);--line:light-dark(#cfd8d1,#2b4a43);--card:light-dark(#fff,#12302a);--ok:light-dark(#1c7a45,#64cf90);--nee:light-dark(#b5311c,#ff9580)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(34px,8vw,48px)}h2{font-size:clamp(22px,5.4vw,28px);line-height:1.2}
+.w{max-width:680px;margin:auto;padding-inline:16px}.top{background:#0F3F37;color:#fff;padding-block:28px 24px}.naar{display:inline-flex;align-items:center;min-height:44px;margin:-10px 0 6px;color:#fff;text-underline-offset:4px}.top p{margin:8px 0 0;color:#d5e3dc}
+button{font:600 17px/1.3 Figtree,system-ui,sans-serif;min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:10px 16px;width:100%;text-align:left;cursor:pointer}
+button:focus-visible{outline:3px solid #E97024;outline-offset:2px}button:disabled{cursor:default}
+.go{background:#E97024;border-color:#E97024;color:#1b0d03;text-align:center}.stil{background:none;text-align:center;font-weight:400}
+.st{display:grid;gap:10px;padding-block:18px 36px}
+#gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#gal button{padding:0;overflow:hidden;position:relative;border-width:2px;display:flex;flex-direction:column;text-align:center}
+#groep{display:grid;gap:26px}#groep>div>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px;margin-top:10px}#groep figure{margin:0;background:var(--card);border:2px solid var(--line);border-radius:12px;overflow:hidden;text-align:center}#groep img{width:100%;aspect-ratio:1;object-fit:cover;display:block}#groep figcaption{padding:6px 3px 8px;font-weight:600;font-size:15px;line-height:1.2}#groep small{display:block;font-weight:400;font-size:13px}#groep .mag{border-color:#E97024}#gal .rij{grid-column:1/-1;margin-top:14px}#gal img{width:100%;aspect-ratio:1;object-fit:cover;display:block}#gal .nieuw img{filter:grayscale(1);opacity:.45}#gal b{padding:7px 4px 1px;font-size:15px}#gal small{padding:0 4px 8px;font-weight:400;font-size:13px;color:var(--mid)}
+.zegel{position:absolute;right:6px;top:6px;border:3px solid #E97024;color:#E97024;background:#fff;border-radius:50%;width:54px;height:54px;display:grid;place-items:center;font:800 14px/1 Gabarito,sans-serif;transform:rotate(-14deg)}
+@media(min-width:560px){#gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pas{background:var(--card);border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.pas figure{margin:0;position:relative}.pas img{width:100%;height:clamp(150px,27vh,260px);object-fit:cover;display:block}.pas figcaption{position:absolute;right:6px;bottom:6px;background:#000a;color:#fff;font-size:13px;padding:1px 7px;border-radius:6px}
+.pas h3{font-size:25px;padding:12px 16px 4px}.pas dl{margin:0;padding:0 16px 8px}.pas dl div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;border-top:1px solid var(--line);padding:7px 0}.pas dt{color:var(--mid);font-size:15px}.pas dd{margin:0;font-weight:600;line-height:1.3}.pas dd small{display:block;font-weight:400;font-size:13px;color:var(--mid)}
+.pas .leeg dd{color:var(--mid);font-weight:400}.pas .nu{background:#E9702426;margin-inline:-16px;padding-inline:16px!important}
+.ez{margin:0;padding:10px 16px 13px;border-top:1px solid var(--line);background:#E970241f}
+.klein img{height:clamp(90px,15vh,150px)}.klein h3{font-size:20px;padding-top:8px}.klein dl div{padding:4px 0}.klein dt,.klein dd{font-size:15px}
+.goed{border-color:var(--ok)!important;color:var(--ok)}.fout{border-color:var(--nee)!important;color:var(--nee)}
+#wie{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#wie button{padding:0;overflow:hidden;text-align:center}#wie img{width:100%;aspect-ratio:1;object-fit:cover;display:block}#wie span{display:block;padding:8px 2px;font-size:15px}
+#uit{border-left:4px solid #E97024;padding:2px 0 2px 12px}#uit p{margin:3px 0}
+.kop{display:flex;align-items:center;gap:12px}.kop button{width:auto;min-height:44px;padding:6px 14px}.balk{flex:1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}.balk i{display:block;height:100%;background:#E97024}
+.zacht{color:var(--mid);font-size:15px;margin:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<section id="home"><div class="top"><div class="w"><a href="../" class="naar">Terug naar Leren Jagen</a><h1>Stampwerk: jachtvogels</h1><p id="stand">Kaarten laden.</p></div></div><div class="w st"><button class="go" id="start">Start</button><p class="zacht" id="hoe"></p><button id="ov">Overzicht: wie hoort bij welke groep?</button><div id="gal"></div><p class="zacht">Tik op een vogel om zijn kaart te bekijken. Hoe belangrijker de vogel, hoe vaker hij terugkomt.</p><p class="zacht">Je stempels staan op dit toestel. Ze gaan mee als je in Leren Jagen je voortgang bewaart. Leerhulp, geen toestemming om te jagen. Zegt je lesboek iets anders? Dan heeft je boek gelijk. Foto's: iNaturalist.</p></div></section>
+<section id="spel" hidden><div class="w st"><div class="kop"><button id="stop">Stop</button><div class="balk"><i id="bar"></i></div></div><p class="zacht" id="fase"></p><h2 id="vr" tabindex="-1" style="outline:0"></h2><div id="pas"></div><div id="wie"></div><div id="opt" style="display:grid;gap:8px"></div><button class="stil" id="weet">Geen idee</button><div id="uit" hidden aria-live="polite"></div><button class="go" id="vol" hidden>Volgende</button></div></section>
+<section id="overz" hidden><div class="top"><div class="w"><h1>Groepen eenden en ganzen</h1><p>Zeven groepen. Alleen de wilde eend is bejaagbaar.</p></div></div><div class="w st"><button class="ovt">Terug</button><div id="groep"></div><p class="zacht" id="mak"></p><button class="ovt">Terug</button></div></section>
+<section id="eind" hidden><div class="top"><div class="w"><h1 id="ek"></h1><p id="et"></p></div></div><div class="w st"><div id="el" style="display:grid;gap:10px"></div><button class="go" id="nog">Nog een ronde</button><button id="terug">Terug naar begin</button></div></section>
+<script>{
+const $=i=>document.getElementById(i),K='stampwerk-v1';
+let V=[],S={},R=null;try{S=JSON.parse(localStorage.getItem(K))||{}}catch{}
+const tel=(p,t)=>{try{window.goatcounter?.count?.({path:p,title:t,event:true})}catch{}};
+const hus=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const dag=()=>{const d=new Date;return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const st=v=>S[v.id]||{d:[],t:''},nodig=v=>[4,3,2][v.p-1],vast=v=>st(v).d.length>=nodig(v),geleden=v=>Math.round((Date.parse(dag())-Date.parse(st(v).t))/864e5);
+const RIJ=['Eerst deze stampen','Daarna deze','Als laatste'],UITLEG=['Bejaagbaar wild. Stempel na 4 dagen goed.','Veel gezien of snel verward. Stempel na 3 dagen goed.','Zie je minder vaak. Stempel na 2 dagen goed.'];
+const show=n=>{for(const s of['home','spel','eind','overz'])$(s).hidden=s!==n;scrollTo(0,0)};
+const zet=(id,o)=>{S={...S,[id]:o};try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
+// kaart: open = welke rijen al ingevuld zijn (null is alles), nu = de rij waar de vraag over gaat
+const pas=(v,{open=null,nu=-1,klein=0,ez=1}={})=>{const c=el('div',null,'pas'+(klein?' klein':'')),f=el('figure'),i=new Image,p=v.ph[klein?0:Math.random()*v.ph.length|0];i.src=p.f;i.alt=v.n;f.append(i,el('figcaption',p.by+(p.l==='cc0'?', CC0':', CC BY')));const dl=el('dl');
+ v.feit.forEach((x,n)=>{const d=el('div'),vol=!open||open.has(n),dd=el('dd',vol?x.a:n===nu?'Wat hoort hier?':'…');if(!vol)d.className='leeg';if(n===nu)d.className+=' nu';d.append(el('dt',x.k),dd);dl.append(d)});c.append(f,el('h3',v.n),dl);if(ez)c.append(el('p',v.ez,'ez'));return c};
+const home=()=>{const n=V.filter(vast).length,w=V.filter(v=>st(v).t&&!vast(v)).length;$('stand').textContent=n?`${n} van de ${V.length} vogels hebben een stempel.`:`${V.length} vogels. Nog geen stempels.`;
+ const k=kies();$('start').textContent=`Start met ${k.map(v=>v.n.toLowerCase()).join(', ').replace(/, ([^,]*)$/,' en $1')}`;$('hoe').textContent=k.some(v=>!st(v).t)?'Je leest eerst de kaarten. Daarna vul je ze zelf in.':'Deze heb je al gezien. Je begint meteen met invullen.';
+ $('gal').replaceChildren(...RIJ.flatMap((t,i)=>{const k=el('div',null,'rij');k.append(el('h2',t),el('p',UITLEG[i],'zacht'));return[k,...V.filter(v=>v.p===i+1).map(v=>{const b=el('button',null,st(v).t?'':'nieuw'),i=new Image;i.src=v.ph[0].f;i.alt='';b.append(i,el('b',v.n),el('small',vast(v)?'Ken je':st(v).d.length?`${st(v).d.length} van ${nodig(v)} dagen`:st(v).t?'Nog lastig':'Nieuw'));if(vast(v))b.append(el('span','Ken ik','zegel'));b.onclick=()=>bekijk(v);return b})]}));show('home')};
+// drie per ronde. Belangrijk gaat voor. Zonder stempel de volgende dag terug, met stempel na 3, 7 of 21 dagen. Zolang er nieuwe zijn, komt er elke ronde een bij
+const kies=()=>{const gez=V.filter(v=>st(v).t),n=V.filter(v=>!st(v).t),rij=(a,b)=>vast(a)-vast(b)||a.p-b.p||geleden(b)-geleden(a),h=gez.filter(v=>geleden(v)>=(vast(v)?[3,7,21][v.p-1]:1)).sort(rij),o=h.slice(0,n.length?2:3);return[...o,...n.slice(0,3-o.length),...gez.filter(v=>!o.includes(v)).sort((a,b)=>geleden(b)-geleden(a)||a.p-b.p)].slice(0,3)};
+const bekijk=v=>{R={q:[{t:'kijk',v,los:1}],i:0};show('spel');toon()};
+const start=()=>{const b=kies(),q=[];for(const v of hus(b))if(!st(v).t)q.push({t:'kijk',v});
+ for(const v of hus(b)){const m=hus(v.feit.map((_,i)=>i)).slice(0,(st(v).t?1:0)+[4,3,2][v.p-1]),open=new Set(v.feit.map((_,i)=>i).filter(i=>!m.includes(i)));if(st(v).t)open.clear();m.forEach(n=>q.push({t:'gat',v,n,open}))}
+ const wie=[];for(const v of b)v.feit.forEach((x,n)=>{if(x.k!=='Groep'&&x.k!=='Bejaagbaar'&&b.every(o=>o===v||!o.feit.some(y=>y.k===x.k&&y.g===x.g)))wie.push({t:'wie',v,n})});
+ const w=[];for(const v of hus(b)){const c=hus(wie.filter(x=>x.v===v))[0];if(c)w.push(c)}q.push(...w,...hus(b.flatMap(v=>hus(v.ex).slice(0,v.p===1?2:1).map(e=>({t:'ex',v,e})))));
+ R={q,i:0,b,mis:new Set,af:0,n:q.length};show('spel');toon()};
+const toon=()=>{const c=R.q[R.i],v=c.v;$('bar').style.width=(R.n?R.af/R.n*100:100)+'%';$('uit').hidden=$('vol').hidden=true;$('opt').replaceChildren();$('wie').replaceChildren();$('pas').replaceChildren();$('weet').hidden=c.t==='kijk';
+ if(c.t==='kijk'){$('fase').textContent=c.los?'':'Eerst kijken';$('vr').textContent=c.los?'':'Lees hem rustig. Straks vul jij hem in.';$('vr').hidden=!!c.los;$('pas').append(pas(v));$('vol').textContent=c.los?'Terug':'Gelezen';$('vol').hidden=false}
+ else{$('vr').hidden=false;$('fase').textContent=(c.her?'Nog een keer. ':'')+{gat:'Vul de kenmerken in',wie:'Van wie is dit?',ex:'Nu in een situatie'}[c.t];const x=v.feit[c.n];
+  if(c.t==='gat'){$('vr').textContent=`${v.n}: ${x.k.toLowerCase()}?`;$('pas').append(pas(v,{open:c.open,nu:c.n,klein:1,ez:0}));opties(x.a,x.w)}
+  if(c.t==='wie'){$('vr').textContent=`${x.k}: ${x.a[0].toLowerCase()+x.a.slice(1)}`;$('wie').append(...hus(R.b).map(o=>{const b=el('button'),i=new Image;i.src=o.ph[Math.random()*o.ph.length|0].f;i.alt='';b.append(i,el('span',o.n));b.dataset.a=o.n;b.onclick=()=>klik(b,o===v);return b}))}
+  if(c.t==='ex'){$('vr').textContent=c.e.q;opties(c.e.a,c.e.w)}}
+ scrollTo(0,0);$('vr').focus({preventScroll:true})};
+const opties=(a,w)=>$('opt').append(...hus([a,...w]).map(t=>{const b=el('button',t);b.dataset.a=t;b.onclick=()=>klik(b,t===a);return b}));
+const klik=(b,ok)=>{const c=R.q[R.i],v=c.v,a=c.t==='wie'?v.n:c.t==='ex'?c.e.a:v.feit[c.n].a;$('weet').hidden=true;
+ for(const k of[...$('opt').children,...$('wie').children]){k.disabled=true;if(k.dataset.a===a)k.classList.add('goed')}if(b&&!ok)b.classList.add('fout');
+ if(ok)R.af++;else{R.mis.add(v.id);R.q.splice(Math.min(R.i+4,R.q.length),0,{...c,her:1})}
+ if(c.t==='gat'){if(ok)c.open.add(c.n);$('pas').replaceChildren(pas(v,{open:ok?c.open:new Set([...c.open,c.n]),nu:c.n,klein:1,ez:0}))}
+ const k=el('strong',ok?'Goed.':(b?'Fout, het is: ':'Het is: ')+a);$('uit').replaceChildren(k,el('p',v.ez));if(!ok&&c.t!=='gat'){$('pas').replaceChildren(pas(v,{klein:1,ez:0}));$('wie').after($('pas'))}else $('vr').after($('pas'));
+ $('uit').hidden=$('vol').hidden=false;$('vol').textContent='Volgende';$('bar').style.width=R.af/R.n*100+'%';$('vol').focus({preventScroll:true});$('vol').scrollIntoView({block:'nearest'})};
+const door=()=>{$('vr').after($('pas'));if(R.q[R.i].los)return home();if(R.q[R.i].t==='kijk')R.af++;R.i++;R.i<R.q.length?toon():klaar()};
+const klaar=()=>{const d=dag(),nw=[];for(const v of R.b){const o=st(v),goed=!R.mis.has(v.id),was=vast(v);zet(v.id,{d:goed?[...new Set([...o.d,d])].slice(-5):was?o.d.slice(0,nodig(v)-1):o.d,t:d});if(vast(v)&&!was)nw.push(v)}
+ const g=R.b.filter(v=>!R.mis.has(v.id));$('ek').textContent=nw.length?`Stempel voor de ${nw.map(v=>v.n.toLowerCase()).join(', ').replace(/, ([^,]*)$/,' en $1')}`:g.length===3?'Alle drie in één keer goed':'Ronde klaar';
+ $('et').textContent=g.length?`Zonder fout: ${g.map(v=>v.n.toLowerCase()).join(', ')}. ${g.some(v=>!vast(v))?'Nog een paar dagen goed, dan volgt de stempel.':''}`:'Nog geen vogel zonder fout. Morgen komen ze terug, en dan gaat het al beter.';
+ const l=R.b.filter(v=>R.mis.has(v.id));$('el').replaceChildren(...(l.length?[el('p','Deze nog een keer lezen:','zacht'),...l.map(v=>pas(v,{klein:1}))]:[]));show('eind')};
+$('ov').onclick=()=>{if(!$('groep').children.length)fetch('groepen.json?v=1').then(r=>r.json()).then(G=>{$('groep').replaceChildren(...G.map(g=>{const d=el('div'),w=el('div');w.append(...g.l.map(x=>{const f=el('figure',null,x.j?'mag':''),i=new Image,c=el('figcaption',x.n);i.loading='lazy';i.src=x.f;i.alt='';if(x.j)c.append(el('small',x.j));f.append(i,c);return f}));d.append(el('h2',g.t),el('p',g.u,'zacht'),w);return d}));$('mak').textContent="Foto's, CC BY of CC0: "+G.flatMap(g=>g.l.map(x=>`${x.n} door ${x.by}`)).join(', ')+'.'}).catch(()=>{$('mak').textContent='Het overzicht laadt niet. Ververs de pagina.'});show('overz')};
+for(const b of document.querySelectorAll('.ovt'))b.onclick=home;
+$('start').onclick=$('nog').onclick=()=>{if(!V.length)return;tel('stampwerk-ronde','Stampwerk ronde');start()};$('vol').onclick=door;$('weet').onclick=()=>klik(null,false);$('stop').onclick=$('terug').onclick=()=>{$('vr').after($('pas'));home()};
+fetch('vogels.json?v=1').then(r=>r.json()).then(d=>{V=d;home()}).catch(()=>{$('stand').textContent='De kaarten laden niet. Ververs de pagina.'});
+}</script><script data-goatcounter="https://harold.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
